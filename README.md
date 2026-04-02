@@ -1,37 +1,90 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# 🌾 WARTRANS KAGUBANG 
+**Sistem Informasi Warga Transmigrasi Kawasan Gula Habang**
 
-https://www.creative-tim.com/live/vue-material-dashboard-laravel-pro
-https://www.creative-tim.com/product/material-dashboard-pro
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
-## required
+## 📖 Tentang Aplikasi
+**WARTRANS KAGUBANG** (Warga Transmigrasi Kawasan Gula Habang) adalah inovasi digital berbentuk tata kelola yang diterapkan di Kabupaten Balangan. Aplikasi berbasis *web* ini dirancang khusus untuk mempermudah dan mendigitalisasi pendataan warga transmigrasi, pendataan kelompok tani, serta pemantauan penyaluran bantuan atau hibah agar lebih tepat sasaran.
 
-npm 9.6.7
-node v18.17.1
 
-## Larevel
+## 🎯 Latar Belakang & Permasalahan
+Pengembangan aplikasi ini dilatarbelakangi oleh beberapa isu strategis:
+* Tidak adanya data warga transmigrasi yang tepat dan akurat.
+* Data dan daftar penerima bantuan/hibah belum termonitoring dengan baik.
+* Tata kelola administrasi yang sebelumnya masih bersifat manual dan belum tertata rapi.
 
-composer install
-php artisan key:generate
-php artisan migrate --seed
-php artisan serve
+## 💡 Manfaat & Hasil Inovasi
+Kehadiran sistem aplikasi ini memberikan dampak positif, antara lain:
+* Menciptakan tata kelola administrasi yang rapi, tepat, akurat, dan *paperless*.
+* Memudahkan proses monitoring penyaluran bantuan/hibah secara bertahap dan berkelanjutan.
+* Terciptanya data Warga Transmigrasi dan Kelompok Tani yang rapi, dengan peningkatan keakuratan data dari 0% menjadi 75%.
 
-## VUE
+## ✨ Fitur Utama
+1. **Portal Transparansi Publik (Beranda):** Halaman depan informatif bagi masyarakat untuk memantau statistik total penduduk, warga disetujui, kelompok tani, dan riwayat penyaluran bantuan terbaru tanpa perlu login.
+2. **Dashboard Admin:** Dasbor ringkasan untuk memantau aktivitas keseluruhan.
+3. **Manajemen Data Penduduk:** Pendaftaran dan pengelolaan data identitas Warga Transmigrasi.
+4. **Manajemen Kelompok Tani:** Pendataan dan pengelompokan warga ke dalam Kelompok Tani.
+5. **Manajemen Bantuan (Grant Aid):** Pencatatan dan monitoring penyaluran bantuan kepada warga/kelompok tani.
+6. **Cetak & Rekap Laporan:** Fitur untuk mengunduh rekap data administrasi dan bantuan dalam format yang rapi.
 
-npm install
-npm run dev
+## 🛠️ Teknologi yang Digunakan
+* **Framework Backend:** Laravel 
+* **Frontend:** Bootstrap 5, HTML5, CSS3, JavaScript (jQuery)
+* **Template Admin:** Material Dashboard
+* **Database:** MySQL
 
-## default
+## 🚀 Panduan Instalasi (Development)
 
-localhost:8000
+Ikuti langkah-langkah berikut untuk menjalankan aplikasi ini di komputer lokal (localhost):
 
-admin@admin.com
-pass: password
+1. **Clone Repository**
+   ```bash
+   git clone [https://github.com/username-kamu/aplikasi-migrasi-balangan.git](https://github.com/username-kamu/aplikasi-migrasi-balangan.git)
+   cd aplikasi-migrasi-balangan
+   ```
 
-untuk development aksses 127.0.0.1. jangan localhost karena akan cors
+2. **Install Dependencies**
+   ```bash
+   composer install
+   npm install && npm run build
+   ```
+
+3. **Konfigurasi Environment**
+   Salin file `.env.example` menjadi `.env`:
+   ```bash
+   cp .env.example .env
+   ```
+   Buka file `.env` dan atur koneksi database kamu:
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=db_wartrans
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+
+4. **Generate Application Key**
+   ```bash
+   php artisan key:generate
+   ```
+
+5. **Konfigurasi Database**
+   * Buat database baru di MySQL (misal menggunakan phpMyAdmin) dengan nama `db_wartrans`.
+   * **Import file `.sql`** yang terdapat di dalam folder `database_sql/` (jika tersedia di repository ini) ke dalam database yang baru saja dibuat untuk memuat struktur tabel beserta data awalnya.
+   * *(Alternatif)* Jika kamu menggunakan migration: jalankan `php artisan migrate --seed`
+
+6. **Jalankan Aplikasi**
+   ```bash
+   php artisan serve
+   ```
+   * Halaman Publik (Beranda): `http://127.0.0.1:8000`
+   * Halaman Login Admin: `http://127.0.0.1:8000/login-admin`
+
+## 🤝 Hak Cipta & Lisensi
+Aplikasi ini dikembangkan sebagai bentuk Inovasi Daerah.
+Hak Cipta &copy;2026 Dinas Koperasi UKM & Tenaga Kerja Kabupaten Balangan.
+```
