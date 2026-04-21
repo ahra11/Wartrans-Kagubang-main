@@ -60,11 +60,11 @@ Ikuti langkah-langkah berikut untuk menjalankan aplikasi ini di komputer lokal (
    Buka file `.env` dan atur koneksi database kamu:
    ```env
    DB_CONNECTION=mysql
-   DB_HOST=127.0.0.1
+   DB_HOST=mysql
    DB_PORT=3306
-   DB_DATABASE=db_wartrans
+   DB_DATABASE=wartrans_db
    DB_USERNAME=root
-   DB_PASSWORD=
+   DB_PASSWORD=root
    ```
 
 4. **Generate Application Key**
@@ -83,6 +83,33 @@ Ikuti langkah-langkah berikut untuk menjalankan aplikasi ini di komputer lokal (
    ```
    * Halaman Publik (Beranda): `http://127.0.0.1:8000`
    * Halaman Login Admin: `http://127.0.0.1:8000/login-admin`
+
+## 🐳 Docker Setup (Recommended)
+
+Untuk menjalankan proyek ini menggunakan Docker, ikuti langkah-langkah berikut:
+
+1. **Jalankan Container**
+   ```bash
+   docker-compose up -d --build
+   ```
+
+2. **Akses Aplikasi**
+   - **Aplikasi Laravel**: [http://localhost:8000](http://localhost:8000)
+   - **phpMyAdmin**: [http://localhost:8080](http://localhost:8080) (Log in dengan Username: `root`, Password: `root`)
+
+3. **Setup Awal di Dalam Container**
+   ```bash
+   # Masuk ke container app
+   docker-compose exec app bash
+
+   # Di dalam container, jalankan setup dasar (Backend & Frontend):
+   composer install
+   npm install
+   npm run build
+   php artisan key:generate
+   php artisan migrate --seed # Atau migrasi manual sesuai kebutuhan
+   exit
+   ```
 
 ## 🤝 Hak Cipta & Lisensi
 Aplikasi ini dikembangkan sebagai bentuk Inovasi Daerah.

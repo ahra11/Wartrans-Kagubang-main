@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         body {
-            background-image: url('{{ asset('assets/img/background.jpg') }}');
+            background-image: url('{{ asset('assets/img/wallpaper-wartrans.jpeg') }}');
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
